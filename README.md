@@ -23,7 +23,7 @@ preview
 
 - 🌱 I’m currently learning **JAVA FULL STACK DEVELOPMENT,SQL**
 
-- 👨‍💻 All of my projects are available at [VyshanviGudimetla](VyshanviGudimetla)
+- 👨‍💻 All of my projects are available at [VyshnaviGudimetla](VyshnaviGudimetla)
 
 - 📫 How to reach me **vallivyshnavi85@gmail.com**
 
